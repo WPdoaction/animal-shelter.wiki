@@ -1,5 +1,5 @@
 Welcome to the animal-shelter wiki!
 
 Entities:
-- Dogs
+- [Dogs](https://github.com/WPdoaction/animal-shelter/wiki/Dogs)
 - Cats
